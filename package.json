@@ -1,0 +1,35 @@
+{
+  "name": "gastos-api",
+  "version": "1.0.0",
+  "description": "API REST para Control de Gastos App — Sprint 4 MVP",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest --coverage --forceExit",
+    "test:watch": "jest --watch"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-validator": "^7.0.1",
+    "helmet": "^7.1.0",
+    "mongoose": "^8.0.3",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "mongodb-memory-server": "^9.1.1",
+    "nodemon": "^3.0.2",
+    "supertest": "^6.3.4"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": ["src/**/*.js", "!src/index.js"],
+    "coverageThreshold": {
+      "global": { "lines": 80, "functions": 80, "branches": 70 }
+    },
+    "coverageReporters": ["text", "lcov", "html"]
+  }
+}
